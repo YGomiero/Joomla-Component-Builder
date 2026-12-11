@@ -1,239 +1,278 @@
+# Joomla Component Builder (JCB) — contribution française
 
-# Joomla Component Builder ([JCB](https://www.joomlacomponentbuilder.com))
+![Bannière Joomla Component Builder](https://raw.githubusercontent.com/joomengine/Joomla-Component-Builder/refs/heads/5.x/admin/assets/images/jcb-banner.jpg)
 
-![Component Builder Banner](https://raw.githubusercontent.com/joomengine/Joomla-Component-Builder/refs/heads/5.x/admin/assets/images/jcb-banner.jpg "Component Builder")
+Ce fork de **Yann Gomiero** accueille la contribution communautaire française à [Joomla Component Builder](https://www.joomlacomponentbuilder.com). Le projet et les versions officielles restent maintenus par **Llewellyn van der Merwe / Vast Development Method**.
 
-This is a professional-grade [Joomla 6.x](https://extensions.joomla.org/extension/component-builder/) component, created with [Joomla Component Builder (JCB)](https://www.joomlacomponentbuilder.com)—a uniquely advanced development engine for building and maintaining complete Joomla extensions.
+## Télécharger le pack français
 
-> 🎥 [Original... Quick Hello World Demo](https://www.youtube.com/watch?v=IQfsLYIeblk&list=PLQRGFI8XZ_wtGvPQZWBfDzzlERLQgpMRE&index=45), yes JCB has been around for over a decade.
+**[Téléchargements et notes de version FR](https://github.com/YGomiero/Joomla-Component-Builder/releases)**
 
-JCB generates native Joomla components, plugins, and modules for Joomla 3.x, 4.x, and 5.x - and is already prepared for Joomla 6. Every compiled project is tailored for the specific version without needing backward compatibility plugins. With integrated version-aware compiling, smart boilerplating, and Git-powered project syncing, JCB is much more than a code generator-it's a **full-stack development pipeline for Joomla extensions**.
+Le pack **6.2.0.4-bêta 4** est un complément de traduction pour **JCB 6.2.0 exactement**, sous Joomla 6. Il ajoute les fichiers de langue et un plugin d'intégration de l'aide française ; il ne contient pas le composant JCB complet. Il refuse les autres versions de JCB. Sa compatibilité avec JCB 6.2.1 ou ultérieur n'est pas validée.
 
-You can install this component easily. The latest release (**6.2.1-alpha2**) is available on [Releases](https://git.vdm.dev/joomla/pkg-component-builder/releases) and updated frequently with full source access.
+1. Sauvegarder les fichiers et la base de données du site.
+2. Installer JCB officiel 6.2.0 et le français pour l'administration Joomla.
+3. Installer **`pkg-JCB-fr-FR-6.2.0.4-beta4.zip`** dans l'installateur d'extensions Joomla.
+4. Vérifier l'activation du plugin de documentation française, puis ouvrir le tableau de bord et les Documents d'aide.
 
-Upgrades are seamless through Joomla's built-in extension update mechanism.
+Les archives « Source code » produites automatiquement par GitHub sont les sources du dépôt au tag indiqué : **utiliser le ZIP `pkg-JCB-fr-FR…` joint à la release pour installer la traduction**.
 
----
+Le pack traduit l'interface couverte par ses fichiers de langue, les onze aides contextuelles standard, le Lisez-moi et les titres d'onglets. Le tableau de bord charge la documentation du fork français. Les aides personnalisées sont conservées ; les aides standard traduites en base ne sont pas multilingues. Les vidéos et le contenu des annonces restent dans leur langue d'origine. Le composant JCB lui-même n'est pas remplacé.
 
-## 🚀 Core Capabilities at a Glance
+**Bêta communautaire :** traduction assistée par IA, relecture linguistique et technique partielle. Des textes codés directement dans JCB peuvent rester en anglais. La présence d'une traduction ne valide pas toutes les procédures historiques sur Joomla 6. Consulter les notes de version avant diffusion ou installation. Aucun serveur de mises à jour automatique du pack français n'est configuré.
 
-Here are just some of the key powers JCB brings:
+- [Documentation française — 105 pages](https://github.com/YGomiero/jcb-documentation/tree/french-docs/french)
+- [Proposition de documentation française en amont](https://github.com/joomengine/jcb-documentation/pull/36)
+- [Contribution au chargement multilingue dans le dépôt officiel](https://git.vdm.dev/joomla/Component-Builder/pulls/1333)
+- [Signaler un problème propre au pack français](https://github.com/YGomiero/Joomla-Component-Builder/issues)
 
-* 🔁 **Bi-Directional IDE Sync** - Fetch custom logic from compiled projects and reintegrate on rebuild.
-* 🧱 **Build Joomla Components, Plugins, and Modules** - Fully native and independently compiled.
-* 🧠 **Superpowers (PHP Class Builder)** - Create namespaced abstract, interface, and trait-based PHP classes visually.
-* 🔌 **Joomla Powers** - Intelligent Joomla class referencing via dynamic placeholders (JPKs) that adapt to Joomla versions.
-* 🗃️ **Smart Boilerplating** - Start fast with 6+ curated demo blueprints for instant use or customization.
-* 🔂 **Round-Trip Development** - Add, update, and persist changes across compiled code using insert/replace tags.
-* 🔐 **Field Types Engine** - Blueprint reusable Joomla-native fields with constraints, security, DB structure, and logic.
-* 🧬 **Admin Views, Custom Admin Views & Site Views** - Fine-grained design for structured or dynamic backend/front-end UIs.
-* 🧮 **Dynamic GET Builder** - Advanced visual query designer for cross-table, filter-rich, deeply joined SQL fetches.
-* 💡 **Snippets, Layouts, Templates & Libraries** - Shareable GUI-linked modules for reusable HTML/CSS/JS integration.
-* 🧰 **Custom Code System** - Write logic once and reuse anywhere; full support for HTML & PHP placeholders and tracking.
-* 🛠️ **Multi-Version Compilation** - Compile version-specific code for J3, J4, J5 without compatibility bloat.
-* 📦 **Package Management** - Export/import blueprints, version control builds, sync with Git, and distribute clean packages.
-* 🖥️ **CLI Integration** - Build commands natively via terminal using Joomla's CLI runner.
-* 🌐 **Update Server Support** - Integrate custom update mechanisms for extensions post-deployment.
+La contribution au chargement multilingue et les documents français suivent des circuits distincts. Leur présence dans ce fork ne signifie pas que l'ensemble de la traduction est intégré à une version officielle.
+
+## Présentation de JCB
+
+JCB est un [composant pour Joomla](https://extensions.joomla.org/extension/component-builder/) destiné à créer et maintenir des extensions Joomla complètes. Il est lui-même construit avec JCB.
+
+[Voir la démonstration historique « Hello World »](https://www.youtube.com/watch?v=IQfsLYIeblk&list=PLQRGFI8XZ_wtGvPQZWBfDzzlERLQgpMRE&index=45) : le projet existe depuis plus de dix ans.
+
+JCB génère des composants, plugins et modules natifs, avec une compilation adaptée à la version Joomla ciblée. Le README amont de cette branche présente les cibles Joomla 3, 4 et 5 et la préparation à Joomla 6 ; consulter les versions officielles et leur documentation pour connaître les possibilités de la version utilisée. La compilation, les modèles de projets et la synchronisation Git forment une chaîne de développement et de maintenance des extensions.
+
+Les [versions officielles et leurs sources](https://git.vdm.dev/joomla/pkg-component-builder/releases) sont publiées par le projet amont. Les mises à jour officielles utilisent le mécanisme de mise à jour des extensions Joomla. **Ce mécanisme est distinct de celui du pack français.**
+
+## Principales fonctionnalités
+
+- **Synchronisation avec l'éditeur de code** : récupérer la logique personnalisée d'un projet compilé et la réintégrer lors d'une nouvelle compilation.
+- **Composants, plugins et modules** : générer des extensions natives et indépendantes.
+- **Super Powers** : gérer visuellement des classes PHP avec espaces de noms, interfaces, classes abstraites et traits.
+- **Joomla Powers** : référencer les classes Joomla au moyen de marqueurs dynamiques JPK adaptés à la version ciblée.
+- **Modèles de projets** : démarrer à partir de composants de démonstration réutilisables et personnalisables.
+- **Développement avec réintégration** : conserver les modifications grâce aux balises d'insertion et de remplacement.
+- **Types de champs** : définir des champs Joomla réutilisables avec leurs contraintes, leur structure de stockage, leur sécurité et leur logique.
+- **Vues d'administration, vues d'administration personnalisées et vues du site** : concevoir des interfaces structurées ou dynamiques.
+- **Dynamic GET** : construire visuellement des requêtes SQL avec jointures et filtres.
+- **Snippets, agencements, modèles et bibliothèques** : réutiliser des éléments HTML, CSS, JavaScript et PHP liés à l'interface.
+- **Code personnalisé** : écrire une logique réutilisable avec marqueurs HTML/PHP et suivi de son intégration.
+- **Compilation par version** : produire du code pour la cible choisie.
+- **Gestion des packages** : importer et exporter des définitions, suivre les versions, synchroniser avec Git et distribuer les extensions.
+- **Ligne de commande** : compiler avec les commandes natives exécutées par Joomla.
+- **Serveurs de mise à jour** : préparer le mécanisme de mise à jour des extensions distribuées.
 
 <details>
-<summary>📚 View 80+ Additional Advanced Features</summary>
-### 🧩 Architecture & Core Logic
+<summary>Afficher les fonctionnalités avancées présentées par le projet amont</summary>
 
-* 🧠 **Super Powers**: Namespaced PHP classes (interfaces, traits, abstracts, finals) managed from GUI
-* 🔌 **Joomla Powers**: Dynamic Joomla class resolution via JPK placeholders per Joomla version
-* 🧱 **Compile native Components, Plugins & Modules** in one unified workflow
-* 🔀 **Multi-version support** (J3, J4, J5, J6-ready) with per-version compilation
-* 🚦 **Conditional logic injection** in models, views, controllers
-* 🧬 **Reusable Admin Views** across multiple components
-* 🧠 **Dynamic GET Builder** for visual cross-table queries
-* 🔄 **Round-trip code integration** with file-to-database inserts/replaces
-* 🧬 **Custom Admin Views** with full MVC override power
-* 🧩 **Site Views** supporting public display of data with custom logic
-* 🔗 **Model linking between views** using subforms and dynamic selectors
-* 🧩 **Shared field reuse across views** and components
-* 🎯 **Dynamic Field Visibility** conditions via user permission structure
-* 📦 **Independent packaging** of views and logic for reuse
+### Architecture et logique
 
-### 📁 File & Code Management
+- Classes PHP avec espaces de noms : interfaces, traits, classes abstraites et finales, gérés dans l'interface.
+- Résolution dynamique des classes Joomla via les marqueurs JPK selon la version.
+- Compilation de composants, plugins et modules dans un processus commun.
+- Prise en charge de plusieurs versions Joomla avec compilation spécifique à chaque cible.
+- Injection conditionnelle de logique dans les modèles, vues et contrôleurs.
+- Réutilisation des vues d'administration entre plusieurs composants.
+- Construction visuelle de requêtes entre plusieurs tables avec Dynamic GET.
+- Réintégration du code par insertion ou remplacement entre fichiers et base de données.
+- Vues d'administration personnalisées permettant de définir la logique MVC.
+- Vues du site pour l'affichage public et la logique personnalisée.
+- Liaison des modèles entre les vues à l'aide de sous-formulaires et de sélecteurs dynamiques.
+- Réutilisation des champs entre vues et composants.
+- Conditions de visibilité des champs liées aux permissions.
+- Distribution indépendante de vues et de leur logique pour réutilisation.
 
-* 🧾 **Insert/Replace tags** for persistent file overrides
-* 🗃️ **PHP & HTML custom code injection** via placeholder system
-* 🛠️ **Automatic file synchronization** on rebuild
-* 🧮 **Reverse string parser** to restore lang strings back to natural text
-* 📋 **Line tracking** to see where code was compiled from
-* 💾 **Auto language string export** from templates & views
-* 🧰 **Helper classes and static utilities** included by default
+### Gestion des fichiers et du code
 
-### 🧠 Code Reuse & Blueprints
+- Balises d'insertion et de remplacement pour conserver les personnalisations.
+- Injection de code PHP et HTML par marqueurs.
+- Synchronisation automatique des fichiers lors de la recompilation.
+- Analyse inverse des constantes de langue pour retrouver leur texte.
+- Suivi des lignes pour retrouver l'origine du code compilé.
+- Export automatique des chaînes de langue des modèles et des vues.
+- Classes d'aide et utilitaires statiques inclus par défaut.
 
-* 🧱 **Demo component blueprints** for rapid prototyping
-* 🔁 **Blueprint export/import** via JSON files and Git repos
-* 📎 **Shared field types** serve as field templates
-* 🎛️ **Custom scripting per field** on get/save
-* 🔀 **Field view-type override (admin vs config)**
+### Réutilisation et modèles de projets
 
-### 🌐 Joomla CMS Integration
+- Définitions de composants de démonstration pour le prototypage.
+- Import et export des définitions au format JSON et via des dépôts Git.
+- Types de champs partagés servant de modèles.
+- Scripts propres à chaque champ lors de la lecture ou de l'enregistrement.
+- Adaptation du type d'affichage d'un champ entre administration et configuration.
 
-* 🔐 **ACL per view, field, item**
-* 🧾 **Field-based Joomla config generation**
-* 📘 **Support for Joomla categories/tags/custom fields**
-* ⚙️ **CLI-ready components** with native terminal support
-* 🛰️ **Joomla Update Server integration**
-* 🧪 **Version-aware language string compilation**
-* 📤 **Remote publishing to custom repo update streams**
+### Intégration à Joomla
 
-### 🧠 Visual GUI & UX
+- Permissions ACL par vue, champ et élément.
+- Génération de la configuration Joomla à partir des champs.
+- Prise en charge des catégories, étiquettes et champs personnalisés Joomla.
+- Composants utilisables en ligne de commande.
+- Intégration des serveurs de mise à jour Joomla.
+- Compilation des chaînes de langue adaptée à la version.
+- Publication distante vers des dépôts et flux de mise à jour personnalisés.
 
-* 🎨 **Layout builder** with inline layout reusability
-* 📁 **Template builder** with overrides
-* 🧠 **Snippets GUI** for code blocks linked to layouts/templates
-* 🧬 **Field injection points in layout/template snippets**
-* 🔁 **Dynamic reload on selection change** via JavaScript binding
-* 📄 **Inline help descriptions** from config
-* 🖱️ **Custom admin menus** and dashboard menu builders
+### Interface visuelle
 
-### 🌍 Internationalization
+- Construction d'agencements et réutilisation de mises en page.
+- Construction de modèles avec personnalisations.
+- Interface de gestion des snippets liés aux modèles et agencements.
+- Points d'injection des champs dans les snippets de modèles et d'agencements.
+- Rechargement dynamique lors d'un changement de sélection en JavaScript.
+- Aide intégrée issue de la configuration.
+- Menus d'administration personnalisés et menus du tableau de bord.
 
-* 🌐 **Excel import/export for language strings**
-* 📁 **Per-field language control**
-* 🧾 **Language string auto-indexing**
-* 🔁 **Reverse engineering of language constants**
-* 🧠 **Per-Joomla-version lang key mapping**
-* 🔧 **GUI to rewrite or update lang string context**
+### Internationalisation
 
-### 📦 Packaging & Distribution
+- Import et export Excel des chaînes de langue.
+- Contrôle de la langue au niveau des champs.
+- Indexation automatique des chaînes.
+- Reconstitution des textes à partir des constantes de langue.
+- Correspondance des clés de langue selon la version Joomla.
+- Interface de modification du contexte des chaînes de langue.
 
-* 📤 **Push component to Git repo**
-* 🔄 **Auto-compile and auto-tag packages**
-* 🎁 **Auto-generated changelog from commits**
-* 📬 **Component update URLs via GUI settings**
-* 🏷️ **Version-aware build ID assignment**
+### Packages et distribution
 
-### ⚙️ Compiler Engine Features
+- Envoi d'un composant vers un dépôt Git.
+- Compilation et création automatiques de tags pour les packages.
+- Génération d'un journal des modifications à partir des commits.
+- Définition des URL de mise à jour dans l'interface.
+- Attribution d'identifiants de compilation selon les versions.
 
-* ⚡ **Under-30-second build time** on large components
-* 📦 **Memory-optimized ZIP builder**
-* 📃 **Build summary report** after compilation
+### Moteur de compilation
 
-### 🧱 Custom Code System (Powerful Dual Feature)
+- Compilation rapide ; le README amont annonce moins de trente secondes pour de grands composants, sans garantie pour chaque environnement.
+- Construction d'archives ZIP avec optimisation de la mémoire.
+- Rapport récapitulatif après compilation.
 
-* 🔧 **Universal reusable code blocks** (inject anywhere by key)
-* 🪄 **Update detection & visual diffing** on reused code
-* 🧬 **Multi-context custom code binding**
-* 📄 **Dynamic placeholder variable injection**
-* 🔁 **Nested custom code support**
-* 🔥 **Advanced compiler hooks per code block**
-* 🧠 **Round-trip tag tracking in PHP/HTML**
+### Code personnalisé
 
-### 🛠 Field Type System
+- Blocs réutilisables, insérables par leur clé.
+- Détection des modifications et comparaison visuelle du code réutilisé.
+- Association du code à plusieurs contextes.
+- Injection dynamique de variables par marqueurs.
+- Imbrication de code personnalisé.
+- Points d'extension de compilation pour chaque bloc.
+- Suivi des balises de réintégration dans le PHP et le HTML.
 
-* 💡 **GUI-defined rules (required, unique, nullable)**
-* 🛡️ **Database schema auto-generated from field settings**
-* 📄 **Per-display field rendering config (list/edit)**
+### Types de champs
 
-### 📐 Dynamic GET (Visual SQL Engine)
+- Règles définies dans l'interface : obligatoire, unique et valeur NULL autorisée.
+- Génération du schéma de base de données à partir des paramètres des champs.
+- Configuration du rendu selon le contexte : liste ou édition.
 
-* 📊 **Design complex joins from GUI**
-* 🔄 **Reusable query sets**
-* 🧾 **Where/group/order statements supported**
-* 🔧 **Switch between list/item GETs**
-* 🛡️ **Output Joomla-native query builder logic**
+### Dynamic GET : requêtes SQL visuelles
 
-### 📁 Snippets, Templates, Layouts, Libraries
+- Conception de jointures complexes dans l'interface.
+- Jeux de requêtes réutilisables.
+- Conditions, regroupements et tris.
+- Sélection d'un élément ou d'une liste.
+- Génération de requêtes avec le constructeur natif de Joomla.
 
-* 🧠 **Snippets = reusable HTML blocks**
-* 🧩 **Layouts = reusable PHP render templates**
-* 🖼️ **Templates = page-level views linked to custom admin/site views**
-* 📦 **Libraries = JS/CSS assets linked to custom admin/site views**
-* 🌐 **CDN/local toggle for library delivery**
-* 🔧 **Repository push/pull/reset workflow**
-* 📥 **Init snippets/layouts/templates via GUI**
+### Snippets, modèles, agencements et bibliothèques
 
-### 📚 Documentation & Metadata
+- Snippets : blocs HTML réutilisables.
+- Agencements : rendus PHP réutilisables.
+- Modèles : vues de page associées aux vues du site ou d'administration personnalisées.
+- Bibliothèques : ressources JavaScript/CSS associées aux vues.
+- Choix entre diffusion locale et CDN.
+- Envoi, récupération et réinitialisation via les dépôts.
+- Initialisation des snippets, agencements et modèles depuis l'interface.
 
-* 📑 **Markdown + PHPDoc docblock support**
-* 🔄 **Update version history logs per entity**
-* 📘 **Auto-documented component structure**
+### Documentation et métadonnées
 
-### 📊 Analytics & Insights
+- Markdown et blocs de documentation PHPDoc.
+- Historique des versions par entité.
+- Documentation automatique de la structure d'un composant.
 
-* 📈 **Track last build, size, line count, field count**
-* 📁 **Total file/folder/line counters**
+### Indicateurs
+
+- Dernière compilation, taille, nombre de lignes et de champs.
+- Compteurs de fichiers, dossiers et lignes.
 
 </details>
----
 
-## 📦 Get Started Now
+## Démarrer avec le projet officiel
 
-* 🔽 **Download**: [Stable Releases](https://git.vdm.dev/joomla/pkg-component-builder/releases) · [Nightly J6](https://git.vdm.dev/joomla/pkg-component-builder/archive/6.x.zip) · [Nightly J5](https://git.vdm.dev/joomla/pkg-component-builder/archive/5.x.zip) · [Nightly J4](https://git.vdm.dev/joomla/pkg-component-builder/archive/4.x.zip)
-* 📥 **Install**: Use Joomla's extension manager
-* 🐳 **Docker**: Run instantly using the [official JCB Docker images](https://hub.docker.com/r/octoleo/joomengine)
-* 🎓 **Learn**: [Onboarding](https://github.com/joomengine/jcb-documentation/blob/master/english/README.md) · [Documentation](https://github.com/joomengine/jcb-documentation/blob/master/english/index.md)
+- **Téléchargements officiels** : [Versions publiées](https://git.vdm.dev/joomla/pkg-component-builder/releases) · [Développement J6](https://git.vdm.dev/joomla/pkg-component-builder/archive/6.x.zip) · [Développement J5](https://git.vdm.dev/joomla/pkg-component-builder/archive/5.x.zip) · [Développement J4](https://git.vdm.dev/joomla/pkg-component-builder/archive/4.x.zip).
+- **Installation** : utiliser le gestionnaire d'extensions Joomla.
+- **Docker** : utiliser les [images Docker officielles JCB](https://hub.docker.com/r/octoleo/joomengine).
+- **Apprentissage** : [Prise en main officielle en anglais](https://github.com/joomengine/jcb-documentation/blob/master/english/README.md) · [Index officiel](https://github.com/joomengine/jcb-documentation/blob/master/english/index.md) · [Documentation française communautaire](https://github.com/YGomiero/jcb-documentation/tree/french-docs/french).
 
----
+## Aide et communauté
 
-## 🤝 Get Help & Join the Community
+- [Discussions GitHub](https://github.com/orgs/joomengine/discussions).
+- [Signaler un problème dans JCB officiel](https://git.vdm.dev/joomla/Component-Builder/issues).
+- [Documentation officielle](https://github.com/joomengine/jcb-documentation/blob/master/english/README.md).
+- [Chaîne vidéo officielle](https://www.youtube.com/@OctoYou).
+- [Ancienne chaîne vidéo — contenu historique](https://www.youtube.com/@Joomlamount).
+- [Groupe Telegram](https://t.me/jcb_group) · [Annonces](https://t.me/Joomla_component_builder).
+- [État des services](https://status.vdm.dev/status/jcb).
+- [Signaler une vulnérabilité](https://www.vdm.io/report-security-issues).
 
-* 💬 [GitHub Discussions](https://github.com/orgs/joomengine/discussions)
-* 🐛 [Report Issues](https://git.vdm.dev/joomla/Component-Builder/issues)
-* 📚 [JCB Documentation](https://github.com/joomengine/jcb-documentation/blob/master/english/README.md)
-* 👨‍🏫 [Video Channel](https://www.youtube.com/@OctoYou) (offical)
-* 🏛️ [Legacy Channel](https://www.youtube.com/@Joomlamount) (outdated)
-* 🔔 [Telegram Groups](https://t.me/jcb_group) · [Announcements](https://t.me/Joomla_component_builder)
-* 📶 [Status](https://status.vdm.dev/status/jcb)
-* 🛡️ [Security Reports](https://www.vdm.io/report-security-issues)
+## Pourquoi JCB est gratuit
 
----
+JCB est développé par des développeurs pour des développeurs. Le projet vise à rendre le développement Joomla accessible aux indépendants comme aux grandes équipes, avec un code maintenable, évolutif et suivi en versions. Il fournit une plateforme de conception et de maintenance d'extensions complètes.
 
-## 🌱 Why It's Free
+## Informations sur le composant
 
-JCB is developed by developers for developers. Its purpose is to democratize high-performance Joomla development by empowering everyone — from solo builders to large teams — to work with clean, scalable, maintainable, and versionable code. This isn't a template generator — it's a full-scale **extension engineering platform**.
+- **Organisation** : [Vast Development Method](https://dev.vdm.io).
+- **Auteur** : [Llewellyn van der Merwe](mailto:joomla@vdm.io).
+- **Composant et dépôt officiel** : [Component Builder](https://git.vdm.dev/joomla/Component-Builder).
+- **Création** : 30 avril 2015.
+- **Version des sources de cette branche lors de cette traduction du README** : 6.2.1-alpha2, compilation du 6 novembre 2026. Cette indication décrit le point de départ du fork, pas la dernière version officielle et pas la compatibilité du pack FR 6.2.0.
+- **Licence** : GNU General Public License version 2 ou ultérieure ; voir LICENSE.txt.
+- **Droits d'auteur** : Copyright (C) 2015 Vast Development Method. Tous droits réservés.
+- **Indicateurs du README amont à cette compilation** : 1 706 339 lignes, 2 166 champs, 11 333 fichiers, 997 dossiers.
 
----
+Créé avec [Joomla Component Builder](https://www.joomlacomponentbuilder.com).
 
-## 🧩 Component Metadata
+## Contributeurs et soutien au projet
 
-* **Company:** [Vast Development Method](https://dev.vdm.io)
-* **Author:** [Llewellyn van der Merwe](mailto:joomla@vdm.io)
-* **Component:** [Component Builder](https://git.vdm.dev/joomla/Component-Builder)
-* **Created:** 30th April, 2015 · **Last Build:** 6th November, 2026 · **Version:** 6.2.1-alpha2
-* **License:** GNU General Public License version 2 or later; see LICENSE.txt · **Copyright:** Copyright (C) 2015 Vast Development Method. All rights reserved.
-* **Lines:** 1706339 · **Fields:** 2166 · **Files:** 11333 · **Folders:** 997
+Ce projet existe grâce aux personnes qui contribuent au [projet Joomla Component Builder](https://github.com/joomengine/Joomla-Component-Builder).
 
-> Generated with [JCB](https://www.joomlacomponentbuilder.com) — The Smartest Way to Build Joomla Extensions.
+[![Contributeurs](https://opencollective.com/Joomla-Component-Builder/contributors.svg?width=890&button=false)](https://github.com/joomengine/Joomla-Component-Builder/graphs/contributors)
 
+### Soutiens financiers
 
-## Contributors
-This project exists thanks to all the people who contribute to the [Joomla Component Builder Project](https://github.com/joomengine/Joomla-Component-Builder).
+Merci à toutes les personnes qui soutiennent le projet ! [Devenir soutien](https://opencollective.com/Joomla-Component-Builder#backer).
 
-[![Contributors](https://opencollective.com/Joomla-Component-Builder/contributors.svg?width=890&button=false)](https://github.com/joomengine/Joomla-Component-Builder/graphs/contributors)
-
-### Backers
-Thank you to all our backers! 🙏 [[Become a backer](https://opencollective.com/Joomla-Component-Builder#backer)]
-
-[![Our Backers on opencollective](https://opencollective.com/Joomla-Component-Builder/backers.svg?width=890)](https://opencollective.com/Joomla-Component-Builder#backers)
+[![Soutiens sur Open Collective](https://opencollective.com/Joomla-Component-Builder/backers.svg?width=890)](https://opencollective.com/Joomla-Component-Builder#backers)
 
 ### Sponsors
-Support this project by becoming a sponsor. Your logo will show up here with a link to your website. [[Become a sponsor](https://opencollective.com/Joomla-Component-Builder#sponsor)]
+
+Soutenez le projet en devenant sponsor. Votre logo pourra apparaître ici avec un lien vers votre site. [Devenir sponsor](https://opencollective.com/Joomla-Component-Builder#sponsor).
 
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/0/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/0/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/1/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/1/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/2/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/2/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/3/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/3/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/4/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/4/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/5/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/5/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/6/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/6/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/7/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/7/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/8/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/8/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/9/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/9/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/10/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/10/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/11/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/11/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/12/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/12/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/13/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/13/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/14/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/14/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/15/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/15/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/16/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/16/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/17/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/17/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/18/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/18/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/19/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/19/website)
+
 [![Sponsor](https://opencollective.com/Joomla-Component-Builder/sponsor/20/avatar.svg)](https://opencollective.com/Joomla-Component-Builder/sponsor/20/website)
