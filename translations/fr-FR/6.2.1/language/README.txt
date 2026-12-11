@@ -1,0 +1,1 @@
+Complément français communautaire pour JCB 6.2.1 exactement. Installer la langue française de Joomla avant ce pack. Sauvegarder le site. Relecture partielle ; des textes codés en dur peuvent rester en anglais. Le composant JCB complet est installé séparément. Licence GPL-2.0-or-later.

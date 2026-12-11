@@ -4,29 +4,36 @@
 
 Ce fork de **Yann Gomiero** accueille la contribution communautaire française à [Joomla Component Builder](https://www.joomlacomponentbuilder.com). Le projet et les versions officielles restent maintenus par **Llewellyn van der Merwe / Vast Development Method**.
 
-## Télécharger le pack français
+## Version stable et traduction française
 
-**[Téléchargements et notes de version FR](https://github.com/YGomiero/Joomla-Component-Builder/releases)**
+Cette branche contient **le code complet de JCB 6.2.1 stable**, synchronisé avec le commit officiel `beb33d8c7d5749ebb9e6b912aaeb9460caf9e4fd`. Le README français et les sources du complément de traduction sont les ajouts communautaires de ce fork.
 
-Le pack **6.2.0.4-bêta 4** est un complément de traduction pour **JCB 6.2.0 exactement**, sous Joomla 6. Il ajoute les fichiers de langue et un plugin d'intégration de l'aide française ; il ne contient pas le composant JCB complet. Il refuse les autres versions de JCB. Sa compatibilité avec JCB 6.2.1 ou ultérieur n'est pas validée.
+**[Télécharger le pack français pour JCB 6.2.1](https://github.com/YGomiero/Joomla-Component-Builder/releases/tag/fr-6.2.1.1-beta1)**
 
-1. Sauvegarder les fichiers et la base de données du site.
-2. Installer JCB officiel 6.2.0 et le français pour l'administration Joomla.
-3. Installer **`pkg-JCB-fr-FR-6.2.0.4-beta4.zip`** dans l'installateur d'extensions Joomla.
-4. Vérifier l'activation du plugin de documentation française, puis ouvrir le tableau de bord et les Documents d'aide.
+Le pack FR est une **bêta communautaire** pour une version stable de JCB. Il complète le composant officiel ; il ne le remplace pas. Il nécessite Joomla 6, JCB **6.2.1 exactement** et la langue française de l’administration.
 
-Les archives « Source code » produites automatiquement par GitHub sont les sources du dépôt au tag indiqué : **utiliser le ZIP `pkg-JCB-fr-FR…` joint à la release pour installer la traduction**.
+1. Sauvegarder les fichiers et la base du site.
+2. Installer JCB officiel 6.2.1 et le français pour l’administration Joomla.
+3. Installer **`pkg-JCB-fr-FR-6.2.1.1-beta1.zip`** dans le gestionnaire d’extensions.
+4. Vérifier le plugin de documentation française, les Documents d’aide et les onglets du tableau de bord.
 
-Le pack traduit l'interface couverte par ses fichiers de langue, les onze aides contextuelles standard, le Lisez-moi et les titres d'onglets. Le tableau de bord charge la documentation du fork français. Les aides personnalisées sont conservées ; les aides standard traduites en base ne sont pas multilingues. Les vidéos et le contenu des annonces restent dans leur langue d'origine. Le composant JCB lui-même n'est pas remplacé.
+Les archives « Source code » automatiques de GitHub contiennent les sources du tag ; le fichier `pkg-JCB-fr-FR…zip` joint à la release est le complément de traduction installable.
 
-**Bêta communautaire :** traduction assistée par IA, relecture linguistique et technique partielle. Des textes codés directement dans JCB peuvent rester en anglais. La présence d'une traduction ne valide pas toutes les procédures historiques sur Joomla 6. Consulter les notes de version avant diffusion ou installation. Aucun serveur de mises à jour automatique du pack français n'est configuré.
+Le pack contient 40 fichiers de langue, les onze aides contextuelles standard, le Lisez-moi français et les titres d’onglets. Le tableau de bord charge la documentation du fork français. Les fiches personnalisées sont conservées. Les aides traduites en base ne sont pas multilingues. Les vidéos et le contenu du tableau d’annonces restent dans leur langue d’origine.
 
-- [Documentation française — 105 pages](https://github.com/YGomiero/jcb-documentation/tree/french-docs/french)
-- [Proposition de documentation française en amont](https://github.com/joomengine/jcb-documentation/pull/36)
-- [Contribution au chargement multilingue dans le dépôt officiel](https://git.vdm.dev/joomla/Component-Builder/pulls/1333)
-- [Signaler un problème propre au pack français](https://github.com/YGomiero/Joomla-Component-Builder/issues)
+Traduction assistée et relecture partielle : certains textes codés directement dans JCB peuvent rester en anglais et les procédures historiques doivent être vérifiées selon leur version. Aucun serveur de mises à jour automatique du pack français n’est configuré. Consulter les notes de version pour les tests réalisés et les limites.
 
-La contribution au chargement multilingue et les documents français suivent des circuits distincts. Leur présence dans ce fork ne signifie pas que l'ensemble de la traduction est intégré à une version officielle.
+### Développement : JCB 6.3 alpha
+
+La branche [`dev`](https://github.com/YGomiero/Joomla-Component-Builder/tree/dev) suit **JCB 6.3.0-alpha1** et inclut le chargement natif de la documentation selon la langue de l’administration. Une alpha reste une préversion, distincte de la stable 6.2.1. Utiliser uniquement le pack correspondant exactement à la version installée ; ne pas installer le pack 6.2.1 sur la 6.3 alpha.
+
+Le [pack historique pour JCB 6.2.0](https://github.com/YGomiero/Joomla-Component-Builder/releases/tag/fr-6.2.0.4-beta4) reste disponible pour cette ancienne version.
+
+- [Documentation française communautaire](https://github.com/YGomiero/jcb-documentation/tree/french-docs/french).
+- [Proposition documentaire en amont](https://github.com/joomengine/jcb-documentation/pull/36).
+- [Contribution au chargement multilingue](https://git.vdm.dev/joomla/Component-Builder/pulls/1333).
+- [Versions officielles de JCB](https://git.vdm.dev/joomla/pkg-component-builder/releases).
+- [Signaler un problème propre au pack français](https://github.com/YGomiero/Joomla-Component-Builder/issues).
 
 ## Présentation de JCB
 
@@ -212,10 +219,9 @@ JCB est développé par des développeurs pour des développeurs. Le projet vise
 - **Auteur** : [Llewellyn van der Merwe](mailto:joomla@vdm.io).
 - **Composant et dépôt officiel** : [Component Builder](https://git.vdm.dev/joomla/Component-Builder).
 - **Création** : 30 avril 2015.
-- **Version des sources de cette branche lors de cette traduction du README** : 6.2.1-alpha2, compilation du 6 novembre 2026. Cette indication décrit le point de départ du fork, pas la dernière version officielle et pas la compatibilité du pack FR 6.2.0.
+- **Version de cette branche** : JCB 6.2.1 stable ; compilation officielle du 23 novembre 2026. La version et la maturité du pack français sont indiquées séparément.
 - **Licence** : GNU General Public License version 2 ou ultérieure ; voir LICENSE.txt.
 - **Droits d'auteur** : Copyright (C) 2015 Vast Development Method. Tous droits réservés.
-- **Indicateurs du README amont à cette compilation** : 1 706 339 lignes, 2 166 champs, 11 333 fichiers, 997 dossiers.
 
 Créé avec [Joomla Component Builder](https://www.joomlacomponentbuilder.com).
 
