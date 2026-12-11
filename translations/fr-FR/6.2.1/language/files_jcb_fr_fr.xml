@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<extension type="file" method="upgrade" version="6.0">
+  <name>files_jcb_fr_fr</name>
+  <version>6.2.1.1-beta1</version>
+  <creationDate>2026-12-11</creationDate>
+  <author>Yann Gomiero / contribution communautaire</author>
+  <license>GNU General Public License version 2 or later</license>
+  <description>Traduction française communautaire pour JCB 6.2.1 exactement. Relecture partielle.</description>
+  <scriptfile>install.php</scriptfile>
+  <fileset>
+    <files folder="fr-FR" target="administrator/language/fr-FR">
+      <filename>fr-FR.com_componentbuilder.ini</filename>
+      <filename>fr-FR.com_componentbuilder.sys.ini</filename>
+      <filename>fr-FR.pkg_component_builder.ini</filename>
+      <filename>fr-FR.pkg_component_builder.sys.ini</filename>
+      <filename>plg_console_componentbuildercommands.ini</filename>
+      <filename>plg_console_componentbuildercommands.sys.ini</filename>
+      <filename>plg_content_componentbuilderadminheaderstabs.ini</filename>
+      <filename>plg_content_componentbuilderadminheaderstabs.sys.ini</filename>
+      <filename>plg_content_componentbuildercomponentdashboardheaderstabs.ini</filename>
+      <filename>plg_content_componentbuildercomponentdashboardheaderstabs.sys.ini</filename>
+      <filename>plg_content_componentbuildercomponentheaderstabs.ini</filename>
+      <filename>plg_content_componentbuildercomponentheaderstabs.sys.ini</filename>
+      <filename>plg_content_componentbuildercustomadminheaderstabs.ini</filename>
+      <filename>plg_content_componentbuildercustomadminheaderstabs.sys.ini</filename>
+      <filename>plg_content_componentbuilderdynamicgetheaderstabs.ini</filename>
+      <filename>plg_content_componentbuilderdynamicgetheaderstabs.sys.ini</filename>
+      <filename>plg_content_componentbuilderfieldorderingtabs.ini</filename>
+      <filename>plg_content_componentbuilderfieldorderingtabs.sys.ini</filename>
+      <filename>plg_content_componentbuilderlanguagetabs.ini</filename>
+      <filename>plg_content_componentbuilderlanguagetabs.sys.ini</filename>
+      <filename>plg_content_componentbuilderprivacytabs.ini</filename>
+      <filename>plg_content_componentbuilderprivacytabs.sys.ini</filename>
+      <filename>plg_content_componentbuildersiteheaderstabs.ini</filename>
+      <filename>plg_content_componentbuildersiteheaderstabs.sys.ini</filename>
+      <filename>plg_extension_componentbuilderactionlogcompiler.ini</filename>
+      <filename>plg_extension_componentbuilderactionlogcompiler.sys.ini</filename>
+      <filename>plg_extension_componentbuilderexportcompiler.ini</filename>
+      <filename>plg_extension_componentbuilderexportcompiler.sys.ini</filename>
+      <filename>plg_extension_componentbuilderfieldorderingcompiler.ini</filename>
+      <filename>plg_extension_componentbuilderfieldorderingcompiler.sys.ini</filename>
+      <filename>plg_extension_componentbuilderheaderscompiler.ini</filename>
+      <filename>plg_extension_componentbuilderheaderscompiler.sys.ini</filename>
+      <filename>plg_extension_componentbuilderlanguagepackaging.ini</filename>
+      <filename>plg_extension_componentbuilderlanguagepackaging.sys.ini</filename>
+      <filename>plg_extension_componentbuilderpowersautoloadercompiler.ini</filename>
+      <filename>plg_extension_componentbuilderpowersautoloadercompiler.sys.ini</filename>
+      <filename>plg_extension_componentbuilderprivacycompiler.ini</filename>
+      <filename>plg_extension_componentbuilderprivacycompiler.sys.ini</filename>
+      <filename>plg_webservices_componentbuilderapiroutes.ini</filename>
+      <filename>plg_webservices_componentbuilderapiroutes.sys.ini</filename>
+    </files>
+  </fileset>
+</extension>
